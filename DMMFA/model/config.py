@@ -6,7 +6,7 @@ import torch
 import os
 parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
 ###通用参数
-parser.add_argument('--scale_factor',type=int,default=10, help='缩放尺度')  #TG 6  Chikusei 10 Houston18=10 SZU=2
+parser.add_argument('--scale_factor',type=int,default=10, help='缩放尺度')  
 parser.add_argument('--sp_root_path',type=str, default='data/spectral_response/',help='光谱相应地址')
 parser.add_argument('--default_datapath',type=str, default="data/",help='高光谱读取地址')
 parser.add_argument('--data_name',type=str, default="Chikusei",help='Houston18=10 DC=10 TG=6 Chikusei=10 NBL=12 cave=10' )
@@ -26,13 +26,13 @@ parser.add_argument('--block', type=int, default=2)
 parser.add_argument("--head", type=int, default=2)
 parser.add_argument("--window", type=int, default=4)
 parser.add_argument('--freq', type=int, default=20, help='20')
-#parser.add_argument("--select", type=str, default=False,help='是否在第二阶段采用 退化引导融合策略')
+
 
 #训练参数
 #训练srf学习率
-parser.add_argument("--S1_lr", type=float, default=0.001,help='0.001')#1e-4 或 5e-5
+parser.add_argument("--S1_lr", type=float, default=0.001,help='0.001')
 parser.add_argument('--niter1', type=int, default=5000, help='# 3000of iter at starting learning rate3000')
-#MoiT学习率   'Houston18=2e-3 DC=5e-4 TG=4e-4 Chikusei=2e-3 NBL=12 cave=4e-4'GF6e-5 LN2=6e-5
+
 parser.add_argument("--lr", type=float, default=2e-3,help='学习率')
 parser.add_argument('--niter', type=int, default=2000, help='#2000 of iter at starting learning rate')
 parser.add_argument('--niter_decay', type=int, default=8000, help='# 2000of iter to linearly decay learning rate to zero')
