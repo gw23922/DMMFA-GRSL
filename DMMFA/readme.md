@@ -25,27 +25,7 @@ The proposed network consists of three main components:
 
 ## Usage
 
-Import the network:
-
-```python
-from network import DMMFA
-
-model = DMMFA(
-    nf=64,
-    hsi_bands=31,
-    msi_bands=3,
-    scale_factor=8
-)
-
-output = model(lr_hsi, hr_msi)
-```
-
-**Input:**
-- `lr_hsi`: Low-resolution hyperspectral image.
-- `hr_msi`: High-resolution multispectral image.
-
-**Output:**
-- `output`: Reconstructed high-resolution hyperspectral image.
+python -m visdom.server -port=8098
 
 ## Citation
 
