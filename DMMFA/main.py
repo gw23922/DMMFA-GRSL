@@ -13,7 +13,7 @@ import time
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"]="TRUE"
 
-"!!!!!!!!!!Please contact me if you have problems running the code： JinXu0615@163.com!!!!!!!!!!!!"
+
 'python -m visdom.server -port=8098'
 
 def setup_seed(seed):
